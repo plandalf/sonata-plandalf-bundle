@@ -1,0 +1,14 @@
+{% extends '@SonataAdmin/standard_layout.html.twig' %}
+{% form_theme form 'bootstrap_3_layout.html.twig' %}
+{% block sonata_head_title %}Plandalf settings{% endblock %}
+{% block sonata_admin_content %}
+<div class="box box-primary">
+    <div class="box-header"><h1 class="box-title">Plandalf settings</h1></div>
+    <div class="box-body">
+        {{ form_start(form) }}
+        {{ form_widget(form) }}
+        <button class="btn btn-primary" type="submit">Save</button>
+        {{ form_end(form) }}
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,38 @@
+{
+    "name": "plandalf/sonata-plandalf-bundle",
+    "description": "Buy buttons, inline Checkouts and Deadline timers for Sonata.",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Plandalf"
+        }
+    ],
+    "keywords": [
+        "sonata",
+        "checkout",
+        "symfony"
+    ],
+    "require": {
+        "php": "^8.2",
+        "symfony/security-csrf": "^6.4 || ^7.0 || ^8.0",
+        "sonata-project/admin-bundle": "^4.46",
+        "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+        "symfony/security-bundle": "^6.4 || ^7.4 || ^8.1",
+        "symfony/validator": "^6.4 || ^7.4 || ^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Plandalf\\SonataPlandalfBundle\\": "src/"
+        }
+    },
+    "archive": {
+        "exclude": [
+            "/.sandbox",
+            "/dist",
+            "/STORE.md",
+            "/*.sh",
+            "/tests"
+        ]
+    }
+}
